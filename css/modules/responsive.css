@@ -1,0 +1,21 @@
+/* HeartWise module: responsive */
+@media(max-width:850px){.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:18px;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.navcta{display:none}.heroGrid,.plateGrid{grid-template-columns:1fr}.hero{padding-top:42px}.heroArt{min-height:300px}.quick{grid-template-columns:repeat(2,1fr)}.dayMeals{grid-template-columns:repeat(2,1fr)}.dayMeal:last-child{grid-column:span 2}.meatGrid{grid-template-columns:1fr}.foodGrid{grid-template-columns:1fr}.habits{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.wrap{width:min(100% - 26px,var(--max))}.nav{height:64px}.navlinks{top:64px}.hero h1{font-size:42px}.hero p{font-size:16px}.heroArt{min-height:255px}.artblob{width:250px;height:250px}.tag1{top:20px}.tag2{bottom:20px}.quick a{padding:10px;font-size:12px}.timeline{grid-template-columns:1fr}.meal{padding:15px}.dayPanel{padding:14px}.dayMeals{grid-template-columns:1fr 1fr}.dayMeal{padding:12px 9px}.foodTiles{grid-template-columns:repeat(2,1fr)}.rules{grid-template-columns:1fr}.medicineBox{grid-template-columns:1fr}.alert ul{grid-template-columns:1fr}.footerInner{align-items:flex-start;flex-direction:column}section{padding:52px 0}}
+@media print{.topbar,.heroActions,.quick,.dayTabs,.printBtn{display:none!important}body{background:#fff}.hero,section{padding:22px 0}.card{box-shadow:none;break-inside:avoid}.dayMeals{grid-template-columns:repeat(5,1fr)}.meatGrid{grid-template-columns:repeat(3,1fr)}.footer{background:white;color:var(--ink)}}
+@media(max-width:850px) {
+  .footerRight { align-items:flex-start; }
+}
+@media(max-width:560px) { .legalDisclaimer { grid-template-columns:1fr; padding:17px; } .brandBy { font-size:10px; } }
+@media(max-width:850px){.plateVisual{width:min(100%,420px)}}
+@media(max-width:560px){
+ .plateVisual{width:min(100%,360px)}
+ .plateLegend{gap:6px}
+ .plateLegend span{padding:8px 10px;font-size:11px}
+ .plateBtn{min-height:74px;padding:14px}
+}
+@media(prefers-reduced-motion:reduce){
+ .plateGraphic .veg-art,.plateGraphic .grain-art,.plateGraphic .protein-art,.plateGraphic .zone-veg,.plateGraphic .zone-grain,.plateGraphic .zone-protein{animation:none!important}
+}
+@media(max-width:850px){.heroArt{min-height:350px}.heroArt .plateSvg{width:min(100%,410px)}.heroArt .tag1{left:0;top:4%}.heroArt .tag2{right:0;bottom:4%}}
+@media(max-width:560px){.heroArt{min-height:300px}.heroArt .plateSvg{width:min(100%,355px)}.heroArt .floatTag{max-width:68%;padding:9px 11px;font-size:11px;border-radius:13px}.heroArt .tag1{top:2%;left:-1%}.heroArt .tag2{bottom:2%;right:-1%}}
+@media(prefers-reduced-motion:reduce){.heroArt .plateSvg,.heroArt .tag1,.heroArt .tag2{animation:none!important}}

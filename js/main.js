@@ -1,0 +1,1 @@
+// HeartWise application entry point. Each feature lives in its own module.\nimport { initNavigation } from "./modules/navigation.js";\nimport { initMealPlanner } from "./modules/meal-planner.js";\nimport { initInteractions } from "./modules/interactions.js";\n\ninitNavigation();\ninitMealPlanner();\ninitInteractions();\n
