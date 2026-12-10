@@ -97,3 +97,18 @@ button:focus-visible, a:focus-visible { outline:3px solid #8fc99b; outline-offse
 @media(prefers-reduced-motion:reduce){
  .plateGraphic .veg-art,.plateGraphic .grain-art,.plateGraphic .protein-art,.plateGraphic .zone-veg,.plateGraphic .zone-grain,.plateGraphic .zone-protein{animation:none!important}
 }
+
+
+/* Hero plate composition: plate stays in the background; messages stay in front. */
+.heroArt { isolation:isolate; min-height:410px; animation:none; }
+.heroArt .artblob { z-index:0; width:min(78%,350px); height:auto; aspect-ratio:1; opacity:.9; filter:blur(1px); }
+.heroArt .plateSvg { z-index:1; width:min(100%,440px); opacity:.97; transform-origin:50% 50%; animation:plateBreath 8s ease-in-out infinite; }
+.heroArt .floatTag { z-index:4; display:inline-flex; align-items:center; gap:8px; max-width:min(74%,255px); padding:12px 16px; border:1px solid rgba(215,231,219,.96); border-radius:16px; background:rgba(255,255,255,.96); box-shadow:0 12px 30px rgba(31,76,48,.12); color:var(--deep); font-size:13px; line-height:1.35; white-space:normal; backdrop-filter:blur(10px); }
+.heroArt .tag1 { left:-2%; top:8%; animation:foregroundTagOne 6s ease-in-out infinite; }
+.heroArt .tag2 { right:-1%; bottom:8%; animation:foregroundTagTwo 6.5s ease-in-out infinite; }
+@keyframes plateBreath { 0%,100%{transform:translateY(0) scale(1)} 50%{transform:translateY(-5px) scale(1.012)} }
+@keyframes foregroundTagOne { 0%,100%{transform:translate3d(0,0,0)} 50%{transform:translate3d(0,-7px,0)} }
+@keyframes foregroundTagTwo { 0%,100%{transform:translate3d(0,0,0)} 50%{transform:translate3d(0,7px,0)} }
+@media(max-width:850px){.heroArt{min-height:350px}.heroArt .plateSvg{width:min(100%,410px)}.heroArt .tag1{left:0;top:4%}.heroArt .tag2{right:0;bottom:4%}}
+@media(max-width:560px){.heroArt{min-height:300px}.heroArt .plateSvg{width:min(100%,355px)}.heroArt .floatTag{max-width:68%;padding:9px 11px;font-size:11px;border-radius:13px}.heroArt .tag1{top:2%;left:-1%}.heroArt .tag2{bottom:2%;right:-1%}}
+@media(prefers-reduced-motion:reduce){.heroArt .plateSvg,.heroArt .tag1,.heroArt .tag2{animation:none!important}}
