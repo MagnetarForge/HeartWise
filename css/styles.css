@@ -112,3 +112,20 @@ button:focus-visible, a:focus-visible { outline:3px solid #8fc99b; outline-offse
 @media(max-width:850px){.heroArt{min-height:350px}.heroArt .plateSvg{width:min(100%,410px)}.heroArt .tag1{left:0;top:4%}.heroArt .tag2{right:0;bottom:4%}}
 @media(max-width:560px){.heroArt{min-height:300px}.heroArt .plateSvg{width:min(100%,355px)}.heroArt .floatTag{max-width:68%;padding:9px 11px;font-size:11px;border-radius:13px}.heroArt .tag1{top:2%;left:-1%}.heroArt .tag2{bottom:2%;right:-1%}}
 @media(prefers-reduced-motion:reduce){.heroArt .plateSvg,.heroArt .tag1,.heroArt .tag2{animation:none!important}}
+
+/* Keep floating messages above the plate */
+
+.plateSvg {
+  position: relative;
+  z-index: 1;
+}
+
+.artblob {
+  position: absolute;
+  z-index: 0;
+}
+
+.floatTag {
+  position: absolute;
+  z-index: 10;
+}
